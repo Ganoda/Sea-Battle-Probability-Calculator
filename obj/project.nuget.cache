@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "gVw0o2p01pc=",
+  "success": true,
+  "projectFilePath": "/home/ganodka/Документы/C#/SeaBattleProbabilityCalculator/SeaBattleProbabilityCalculator.csproj",
+  "expectedPackageFiles": [
+    "/home/ganodka/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.9/microsoft.aspnetcore.app.ref.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
